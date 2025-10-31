@@ -1,4 +1,4 @@
-CREATA TABLE IF NOT EXIST S security.user (
+CREATE TABLE IF NOT EXISTS security.user (
     telefone_id VARCHAR(20) PRIMARY KEY,
     name VARCHAR(255) NOT NULL,
     dt_create TIMESTAMPTZ NOT NULL DEFAULT NOW()
